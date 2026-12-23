@@ -1,6 +1,6 @@
 # RotForest — 게임플레이 문서
+<img width="400" height="225" alt="bandicam 2026-08-10 04-01-40-991 (1)" src="https://github.com/user-attachments/assets/9b3411f0-5ba9-4b88-a71a-094663b86943" />
 
-<img width="400" height="225" alt="bandicam 2026-08-20 20-49-07-148" src="https://github.com/user-attachments/assets/d0055de6-78cc-4984-8e4d-6f7dd528ca51" />
 
 ---
 ## 기본 시스템
