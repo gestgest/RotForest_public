@@ -8,7 +8,8 @@ _구 Zombie Hunter, 리마스터 후 RotForest_
 > 동료를 늘리고 무기를 강화하는 한 판 단위의 게임입니다.
 
 - [구글플레이 링크](https://play.google.com/store/apps/details?id=com.XYG.RotForest)
-<img width="947" height="464" alt="image" src="https://github.com/user-attachments/assets/f5c8077b-b948-49a1-a9e9-a6b2267427c3" />
+<img width="947" height="464" alt="image" src="https://github.com/user-attachments/assets/289b96c7-42e7-40d0-ab1b-28888f1b53a2" />
+
 
 
 | 항목 | 내용 |
